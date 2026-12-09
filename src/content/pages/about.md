@@ -2,7 +2,7 @@
 archetype: "about"
 title: "About Paul Davis Restoration of Charleston | Charleston Restoration Company"
 h1: "About Paul Davis Restoration of Charleston"
-meta_description: "Paul Davis Restoration of Charleston has served Charleston since. Meet our restoration team. Locally owned."
+meta_description: "Paul Davis Restoration of Charleston serves Charleston. Meet our restoration team. Locally owned."
 primary_keyword: "paul davis restoration of charleston charleston"
 secondary_keywords: ["local restoration company", "licensed restoration contractor"]
 search_intent: "navigational_trust"
