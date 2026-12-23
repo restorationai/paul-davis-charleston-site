@@ -1,0 +1,23 @@
+{
+  "src": "/images/hero-bg.webp",
+  "phone": "/images/hero-bg-phone.webp",
+  "v": "20261221",
+  "hero_sha": "699c7792394b676161712ae701c6c051d13b0710a705290c971210c3d1fb71ba",
+  "subject": "two Paul Davis Restoration vans",
+  "box": [
+    0.2568,
+    0.43,
+    0.9469,
+    0.75
+  ],
+  "fits": true,
+  "whole": true,
+  "aspect": 1.35,
+  "rect": [
+    339,
+    0,
+    1376,
+    768
+  ],
+  "keep_top": 0.8
+}
